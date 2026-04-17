@@ -16,7 +16,5 @@ npm run build
 
 - `index.html` — page structure and script linkage
 - `styles.css` — app styling
-- `app.ts` — TypeScript flashcard logic
-- `app.js` — compiled JavaScript for the browser
-- `tsconfig.json` — TypeScript compiler settings
-- `package.json` — project scripts and dependencies
+- `ts/` — TypeScript source files
+- `js/` — compiled JavaScript for the browser
